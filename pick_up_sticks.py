@@ -20,11 +20,11 @@ while remaining_sticks > 0:
     else:
         current_player = 1
     
-    print(remaining_sticks, "stick(s) left.")
-    print("Player", str(current_player))
-    sticks_taken = int(input())
-    while (min_sticks > sticks_taken > max_sticks):
-        sticks_taken = int(input("Invalid amount."))
+    print("\nThere are", remaining_sticks, "stick(s) left.")
+    print("Player", str(current_player) + "'s turn")
+    sticks_taken = int(input("How many sticks will you pick up? "))
+    while (sticks_taken > max_sticks or sticks_taken < min_sticks):
+        sticks_taken = int(input("Invalid amount. How many sticks will you pick up? "))
     remaining_sticks -= sticks_taken
 
-print("Player", current_player, "wins!")
+print("\nThere are no sticks left, Player", current_player, "wins!")
