@@ -23,5 +23,8 @@ while remaining_sticks > 0:
     print(remaining_sticks, "stick(s) left.")
     print("Player", str(current_player))
     sticks_taken = int(input())
+    while (min_sticks > sticks_taken > max_sticks):
+        sticks_taken = int(input("Invalid amount."))
+    remaining_sticks -= sticks_taken
 
 print("Player", current_player, "wins!")
